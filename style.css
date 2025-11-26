@@ -1,0 +1,52 @@
+/* Basic styling for book website */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f2ef;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #5c4bb7;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.genre-section {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.genre-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.genre-card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 7px solid #5c4bb7;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.genre-card h3 {
+    margin-top: 0;
+}
+
+.genre-card a {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #5c4bb7;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.genre-card a:hover {
+    background-color: #4a3aa0;
+}
